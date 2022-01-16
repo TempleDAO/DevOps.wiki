@@ -1,4 +1,4 @@
-This page describes how the monorepo is setup.
+MonoRepo: [https://github.com/TempleDAO/temple](https://github.com/TempleDAO/temple)
 
 # General
 * Merged dapp, protocol, analytics-backend projects into monorepo. git history preserved for `main` branch. Other branches won't be migrated.
