@@ -7,7 +7,7 @@ MonoRepo: [https://github.com/TempleDAO/temple](https://github.com/TempleDAO/tem
 * Created a sample "Demo" shared lib to serve as a template on how to create future projects
 * Reconfigured Vercel integration
   * We no longer need to add users to Vercel to get it to deploy. All PRs, stage main 'pushes' will be deployed. 
-  * See the [Vercel Wiki](../Vercel-Setup) Page for details
+  * See the [Vercel Wiki](./Vercel-Setup) Page for details
 * GitHub Actions
   * Deploy to vercel for *every PR*, this will generate a preview PR url like `https://pr-134.preview.templedao.link`
   * Pushes (merging pr's) to stage will deploy to a stage url
